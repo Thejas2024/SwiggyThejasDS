@@ -1,0 +1,765 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.background{
+    position: relative;
+
+}
+.corner{
+    position: absolute;
+    
+}
+
+.right-corner{
+    top: 100px;
+     position: absolute;
+     right: 0px;
+     width: 210px;
+}
+.left-corner{
+     position: absolute;
+     top: 100px;
+     left: 0px;
+     width: 210px;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 120px;
+    background-color: #FF5200;
+}
+
+.logo{
+    position: relative;
+    margin-left: 100px;
+    right: 140px;
+    height: 40px;
+    width: 150px;
+    
+}
+
+
+.head a{
+    text-decoration: none;
+    font-size: 16px;
+    font-family: sans-serif;
+    margin-right: 24px;
+    font-weight: 600;
+    color: #fff;
+}
+
+
+
+.App{
+    height: 55px;
+    width: 150px;
+    border-radius: 10px;
+    border: solid 2px;
+    background-color: #FF5200;
+    font-size: 16px;
+    font-family: sans-serif;
+    margin-right: 24px;
+    font-weight: 600;
+    color: #fff;
+    border: 2px solid;
+}
+
+.signin{
+     height: 55px;
+    width: 131px;
+    border-radius: 10px;
+    background-color: black;
+    border: none;
+    font-size: 16px;
+    font-family: sans-serif;
+    margin-right: 24px;
+    font-weight: 600;
+    color: #fff;
+}
+a span{
+    text-align: center;
+}
+
+
+
+.moto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 258px;
+    background-color: #FF5200;
+}
+
+.order{
+    font-size: 48px;
+    text-align: center;
+    font-family: sans-serif;
+    font-weight: 600;
+    color: #fff;
+}
+
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    height: 62px;
+    width: 305px;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.maps{
+    position: absolute;
+    left: 10px;
+    font-size: 20px;
+    color: #FF5200;
+}
+
+.bars{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.loc{
+    text-align: right;
+    font-family: sans-serif;
+    font-size: 15px;
+    color: #AA8F91      ;
+    padding-left: 20px;
+    margin-left: 16px;
+    font-weight: 500;
+}
+.Location{
+    height: 50px;
+    width: 70px;
+    border: none;
+}
+
+.serchbar{
+    height: 62px;
+    width: 481px;
+    border-radius: 10px;
+    font-family: sans-serif;
+    font-size: 14px;
+    color: #AA8F91;
+    padding-left: 20px;
+    border: none;
+}
+
+
+.search{
+     position: relative;
+  
+}
+
+.magnifier{
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  pointer-events: none; 
+}
+
+
+
+.services{
+    height:385px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FF5200;
+}
+
+.containers{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 365px;
+    width: 1250px;
+}
+
+.orders{
+    display: flex;
+    flex-direction:column;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    height: 220vh;
+    background-color: #FFFFFF;
+}
+
+.order-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 430px;
+    width: 1215px;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    
+}
+
+.order-container::-webkit-scrollbar{
+    display: none;
+}
+
+.order-food{
+    font-family: sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.Instamart {
+    display: flex;
+    flex-direction: row;
+    
+    gap: 10px;
+    width: 1215px;
+    height: 285px;
+   
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+}
+
+.Instamart::-webkit-scrollbar{
+    display: none;
+}
+
+.Dining{
+    display: flex;
+    flex-direction: row;
+   gap: 10px;
+    align-items: center;
+    height: 415px;
+    width: 1215px;
+   
+    
+     overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 65vh;
+    background-color: #F0F0F5;
+}
+
+.cards{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.groceries{
+    height: 283px;
+    width: 150px;
+   border-radius: 15px;
+   background-color: #FFFFFF;
+}
+
+.groceries-name{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 104px;
+    width: 150px;
+    
+}
+
+p span{
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #414449;
+}
+
+.groceries-name p{
+  
+    font-size: 20px;
+    font-weight: 600;
+    
+}
+
+.headings{
+    position: absolute;
+   left: 150px;
+   top: 2000px;
+}
+
+.paragraph{
+    position: absolute;
+    top: 75px;
+    left: 180px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS';
+    color: #02060C;
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.paragraph2{
+   position: absolute;
+   top: 630px;
+    left: 180px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS';
+    color: #02060C;
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: 600;
+
+}
+
+
+
+
+
+
+.resto-card {
+    width: 340px;
+    height: 374px;
+    border: 1px solid #e5e5e5;
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: thistle;
+}
+
+
+.resto-mage {
+    height: 185px;
+    width: 100%;
+    flex-shrink: 0;
+    background-image:
+        linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.8)),
+        url('./assets/Discover/ice.jpg');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+}
+.resto-mage2 {
+    height: 185px;
+    width: 100%;
+    flex-shrink: 0;
+    background-image:
+        linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.8)),
+        url('./assets/Discover/Dine.jpg');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+}
+.resto-mage4 {
+    height: 185px;
+    width: 100%;
+    flex-shrink: 0;
+    background-image:
+        linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.8)),
+        url('./assets/Discover/PizzaHouse.jpg');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+}
+
+.resto-mage3{
+    height: 185px;
+    width: 100%;
+    flex-shrink: 0;
+    background-image:
+        linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.8)),
+        url('./assets/Discover/bar.jpg');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+}
+
+.resto-mage1 {
+    height: 185px;
+    width: 100%;
+    flex-shrink: 0;
+    background-image:
+        linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.8)),
+        url('./assets/Discover/candy.jpg');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+}
+
+.resto-cfe {
+    width: 100%;
+    margin: 0;
+    padding: 10px 14px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.resto-cfe span {
+    font-size: 19px;
+    font-weight: 600;
+    color: white;
+}
+
+.stars {
+    font-size: 15px !important;
+    white-space: nowrap;
+}
+
+.fa-star {
+    background-color: #1F943C;
+    border-radius: 50%;
+    padding: 3px;
+    font-size: 12px;
+    margin-right: 3px;
+}
+
+
+.cfe-loc {
+    height: 65px;
+    width: 100%;
+    padding: 5px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    flex-shrink: 0;
+}
+
+.address {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+}
+
+.address span {
+    color: #737579;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+/* Offers section */
+.offers {
+    width: 100%;
+    height: 124px;
+    padding: 7px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: white;
+}
+
+.discount {
+    height: 38px;
+    width: 100%;
+    background-color: #1BA672;
+    border-radius: 10px;
+}
+
+.offers-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    padding: 10px;
+    color: white;
+}
+
+.offers-title span {
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+}
+
+.discount2 {
+    height: 38px;
+    width: 100%;
+    background-color: #C9F7E9;
+    border-radius: 10px;
+}
+
+.offers-title2 {
+    font-size: 16px;
+    color: #1BA672;
+    padding: 10px;
+    margin: 0;
+}
+
+.extra-off {
+    font-size: 13px;
+    color: #51409A;
+    padding: 3px 0;
+    margin: 0;
+}
+
+
+
+.Dining {
+    
+    overflow: scroll;
+}
+
+.reso-bars {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    height: 400px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding: 10px;
+    scroll-behavior: smooth;
+}
+
+
+.resto-card {
+    flex-shrink: 0;
+    height: 374px;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+
+.Dining::-webkit-scrollbar {
+    display: none;
+}
+
+
+.paragraph3{
+    position: absolute;
+    left: 180px;
+    bottom: 490px;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS';
+    color: #02060C;
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.download{
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.cities{
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    margin-top: 20px;
+   
+}
+
+.delivery-cities{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    flex-shrink:0 ;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 230px;
+    width: 1160px;
+    
+}
+.paragraph4{
+    position: absolute;
+    top: 2770px;
+    left: 180px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS';
+    color: #02060C;
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.cities-container{
+    height: 58px;
+    width: 270px;
+    border: solid 2px #414449;
+    border-radius: 10px;
+}
+
+.cities-container p{
+   padding: 15px;
+    text-align: center;
+    color: #414449;
+    font-weight: 400;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS';
+  
+   
+    font-size: 16px;
+    
+}
+
+.show-more{
+    
+    height: 58px;
+    width: 270px;
+    border: solid 2px #414449;
+    border-radius: 10px;
+
+}
+
+
+
+
+.show-more {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+    border-color: #FF5200;
+}
+.show-more  label{
+   padding-left: 35%;
+    font-weight: 400;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS';
+    font-size: 16px;
+     color: #FF5200;
+    
+}
+
+.show-more  select{
+    border: none;
+   margin-right: 20%;
+   color: #FF5200;
+}
+
+.footer-1{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    height: 80%;
+    width: 80%;
+    
+  
+}
+
+.swiggy-icon{
+    display: flex;
+    justify-content: center;
+    height: 450px;
+    width: 270px;
+    
+}
+
+.company{
+    height: 450px;
+    width: 230px;
+    
+    display: flex;
+   margin: 0px auto;
+   padding: 20px;
+}
+
+ul{
+    list-style: none;
+}
+
+li{
+    margin-top: 7px;
+}
+
+.comp{
+    font-weight: bold;
+    color: #15181E;
+    font-size: 18px;
+    font-family: sans-serif;
+}
+
+.company-1{
+    padding: 20px;
+    height: 450px;
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+
+}
+
+li{
+    font-family: sans-serif;
+    font-weight: 200;
+
+    font-size: 16px;
+    color: #616469;
+    padding: 8px;
+}
+
+.legal{
+    margin: 20px;
+}
+
+.com{
+    margin-top: 40px;
+    
+}
+
+.playstore{
+    background-color: #F0F0F5;
+    height: 12vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.playstore p{
+    font-size: 24px;
+    font-family: sans-serif,Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    color: #3E4F5D;
+}
+
+.divider{
+    margin: 0px auto;
+    height: 2px;
+    width: 90%;
+    background-color: #3E4F5D;
+}
+
+.com2{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+.icons{
+    margin-top: 7px;
+    padding: 10px;
+    display: flex;
+    font-size: 20px;
+    gap: 10px;
+}
+
+.swiggy-icon div p{
+    font-family: serif;
+    color: #61646D;
+    font-weight: bold;
+}
